@@ -1,0 +1,3 @@
+# Demo redesign - not for indexing
+User-agent: *
+Disallow: /

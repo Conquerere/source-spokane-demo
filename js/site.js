@@ -60,3 +60,13 @@
     }
   });
 })();
+// Click-to-load video facade: the third-party player only loads after the user presses play.
+document.querySelectorAll('.video-play[data-embed]').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var f=document.createElement('iframe');
+    f.src=btn.dataset.embed; f.title=btn.dataset.title||'Video'; f.className='video-frame';
+    f.setAttribute('allow','autoplay; encrypted-media; picture-in-picture; fullscreen'); f.setAttribute('allowfullscreen','');
+    f.setAttribute('tabindex','0');
+    btn.replaceWith(f); f.focus();
+  });
+});

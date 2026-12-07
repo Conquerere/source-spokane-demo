@@ -123,7 +123,9 @@ section{padding:clamp(3rem,7vw,5.5rem) 0}
 .card.link-card{position:relative}
 .card.link-card .stretch::before{content:"";position:absolute;inset:0}
 .card.link-card:hover{transform:translateY(-3px)}
-.paths{margin-top:-3rem;position:relative;z-index:2;padding:0}
+.paths{margin-top:-5rem;position:relative;z-index:2;padding:0}
+.paths .path{height:100%;display:flex;flex-direction:column}
+.paths .path a{margin-top:auto}
 .path{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:1.4rem 1.4rem 1.5rem;border-top:5px solid var(--sky);position:relative}
 .path h2{font-size:1.35rem;margin-bottom:.3rem}
 .path p{color:var(--muted);margin-bottom:.6rem;font-size:.98rem}
@@ -247,3 +249,18 @@ body{overflow-x:clip}
 .video-play .play-label{position:absolute;left:0;right:0;bottom:0;padding:1rem;background:linear-gradient(transparent,rgba(9,31,44,.9));color:#fff;font-weight:800;text-align:left}
 .video-frame{width:100%;height:760px;border:0;border-radius:var(--radius);background:#fff;box-shadow:var(--shadow);display:block}
 @media (max-width:600px){.video-frame{height:680px}}
+
+/* Audience paths: keep .path look when the heading is an h3 */
+.path h3{font-size:1.35rem;margin-bottom:.3rem}
+@media (min-width:1061px){
+  .nav-desktop-hide{display:none!important}
+}
+@media (max-width:1060px){
+  .nav>ul>li{order:8}
+  .nav>ul>li.nav-home{order:1}
+  .nav>ul>li.nav-care{order:2}
+  .nav>ul>li.nav-jobs{order:3}
+  .nav>ul>li.has-sub{order:4}
+  .nav>ul>li.nav-donate{order:5}
+  .nav>ul>li.nav-contact{order:6}
+}

@@ -264,3 +264,9 @@ body{overflow-x:clip}
   .nav>ul>li.nav-donate{order:5}
   .nav>ul>li.nav-contact{order:6}
 }
+
+/* Four homepage paths: Join our team, Find DDA care, Find BRS care, Donate.
+   4 across on desktop, 2x2 on tablet, stacked on phones. */
+.paths .paths-grid{grid-template-columns:1fr}
+@media (min-width:640px){.paths .paths-grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1100px){.paths .paths-grid{grid-template-columns:repeat(4,1fr)}}

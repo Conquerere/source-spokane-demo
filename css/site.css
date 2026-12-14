@@ -270,3 +270,9 @@ body{overflow-x:clip}
 .paths .paths-grid{grid-template-columns:1fr}
 @media (min-width:640px){.paths .paths-grid{grid-template-columns:repeat(2,1fr)}}
 @media (min-width:1100px){.paths .paths-grid{grid-template-columns:repeat(4,1fr)}}
+
+/* founder video moved up: directly after the "How can we help" cards */
+.video-near-top{padding-top:clamp(2.5rem,5vw,4rem)}
+.video-near-top .video-facade{max-width:380px}
+.video-near-top .video-play img{aspect-ratio:9/16;object-position:50% 50%}
+@media (max-width:860px){.video-near-top .video-facade{max-width:340px}}

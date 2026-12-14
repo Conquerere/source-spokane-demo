@@ -278,4 +278,4 @@ body{overflow-x:clip}
 @media (max-width:860px){.video-near-top .video-facade{max-width:340px}}
 
 /* DDA house photo moved to the top of the DDA page (Dec 14, per Elijah) */
-.dda-top-photo{display:block;max-width:480px;margin:0 auto clamp(2rem,4vw,3rem)}
+.dda-top-photo{display:block;max-width:480px;margin:1rem 0 1.5rem}

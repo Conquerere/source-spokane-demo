@@ -46,7 +46,7 @@
       e.preventDefault();
       if(!validate(form))return;
       status.hidden=false;
-      status.textContent='Demo only: your form looks good, but nothing was sent. On the live site this would go straight to The Source Spokane.';
+      status.textContent='Demo only: your form looks good, but nothing was sent. On the finished site this would go to The Source Spokane.';
       status.focus();
     });
     // multi-step
